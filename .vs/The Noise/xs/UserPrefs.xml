@@ -1,0 +1,16 @@
+﻿<Properties StartupConfiguration="{AE5441BB-2DBD-5D89-D430-E1D51F41F6F0}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Scripts/CameraController.cs">
+    <Files>
+      <File FileName="Assets/Scripts/AudioLoudnessDetection.cs" Line="2" Column="1" />
+      <File FileName="Assets/Scripts/PlayerController.cs" Line="43" Column="1" />
+      <File FileName="Assets/Scripts/CameraController.cs" Line="12" Column="3" />
+    </Files>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="6f9bb544-7819-4ce8-88e7-825c04d35e34" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>
